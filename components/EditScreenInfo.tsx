@@ -8,11 +8,9 @@ export const EditScreenInfo = ({ path }: { path: string }) => {
   return (
     <View>
       <View className={styles.getStartedContainer}>
-        <Text className={styles.getStartedText}>{title}</Text>
         <View className={styles.codeHighlightContainer + styles.homeScreenFilename}>
-          <Text>{path}</Text>
+          <Text className="text-2xl font-bold text-blue-600">Hello, Welcome To Expo 🎉</Text>
         </View>
-        <Text className={styles.getStartedText}>{description}</Text>
       </View>
     </View>
   );
